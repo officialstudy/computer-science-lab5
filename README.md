@@ -89,7 +89,6 @@
 
 ```mermaid
 flowchart LR
-    flowchart LR
     U[Пользователь] --> UI[Сайт или приложение]
     UI --> S[Поиск туров]
     S --> DB[(Туры и цены)]
